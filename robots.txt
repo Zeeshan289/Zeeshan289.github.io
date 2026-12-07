@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /thanks/
-
-Sitemap: https://zeeshan289.github.io/sitemap-index.xml
